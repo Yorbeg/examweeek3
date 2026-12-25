@@ -492,3 +492,60 @@ body {
     height: auto;
     display: block;
 }
+.learn {
+    width: 100%;
+    background-color: white;
+    padding: 100px 0;
+}
+
+.learn-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.learn-left {
+    width: 580px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.learn-card {
+    width: 275px;
+    background-color: whitesmoke;
+    padding: 30px 25px;
+}
+
+.num {
+    width: 45px;
+    height: 45px;
+    background-color: gold;
+    color: navy;
+    font-size: 18px;
+    font-weight: 800;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 22px;
+}
+
+.learn-card p {
+    font-size: 18px;
+    font-weight: 700;
+    color: navy;
+    line-height: 1.5;
+}
+
+.learn-right {
+    width: 460px;
+    flex-shrink: 0;
+}
+
+.learn-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
