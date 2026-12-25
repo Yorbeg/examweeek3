@@ -636,3 +636,383 @@ body {
     font-weight: 700;
     text-decoration: underline;
 }
+.readers {
+    width: 100%;
+    background-color: white;
+    padding: 100px 0;
+}
+
+.readers-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.readers-left {
+    width: 380px;
+    flex-shrink: 0;
+}
+
+.readers-left h2 {
+    font-size: 40px;
+    font-weight: 800;
+    color: navy;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.readers-text {
+    font-size: 16px;
+    color: gray;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.rating-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.big-dots {
+    display: flex;
+    gap: 5px;
+}
+
+.big-dots span {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 2px solid gold;
+}
+
+.big-dots span.full {
+    background-color: gold;
+}
+
+.big-dots span.half {
+    background: linear-gradient(to right, gold 50%, white 50%);
+}
+
+.rating-row b {
+    font-size: 19px;
+    color: navy;
+}
+
+.rating-sub {
+    font-size: 16px;
+    font-weight: 700;
+    color: navy;
+}
+
+.readers-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.review-card {
+    width: 340px;
+    background-color: navy;
+    padding: 30px;
+}
+
+.user-top {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.user-img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-top h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.small-dots {
+    display: flex;
+    gap: 4px;
+}
+
+.small-dots span {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 1px solid gold;
+}
+
+.small-dots span.full {
+    background-color: gold;
+}
+
+.small-dots span.half {
+    background: linear-gradient(to right, gold 50%, navy 50%);
+}
+
+.review-card h5 {
+    font-size: 19px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.review-card p {
+    font-size: 15px;
+    color: lightblue;
+    line-height: 1.6;
+}
+.articles {
+    width: 100%;
+    background-color: whitesmoke;
+    padding: 100px 0;
+}
+
+.article-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.article-card {
+    width: 360px;
+    background-color: white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.article-img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+}
+
+.article-body {
+    padding: 25px 30px 30px 30px;
+}
+
+.article-body h3 {
+    font-size: 22px;
+    font-weight: 800;
+    color: navy;
+    line-height: 1.35;
+    margin-bottom: 15px;
+}
+
+.article-body p {
+    font-size: 16px;
+    color: gray;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.article-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.read-more {
+    font-size: 17px;
+    font-weight: 700;
+    color: navy;
+    text-decoration: none;
+    border-bottom: 2px solid navy;
+    padding-bottom: 2px;
+    transition: 0.3s;
+}
+
+.read-more:hover {
+    color: gold;
+    border-color: gold;
+}
+
+.article-footer span {
+    font-size: 15px;
+    color: navy;
+}
+.updates {
+    width: 100%;
+    background-color: white;
+    padding: 100px 0;
+}
+
+.update-box {
+    background-color: gold;
+    padding: 85px 40px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.update-box h2 {
+    font-size: 40px;
+    font-weight: 800;
+    color: navy;
+    margin-bottom: 18px;
+}
+
+.update-box span {
+    display: inline-block;
+    width: 50px;
+    height: 3px;
+    background-color: navy;
+    margin-bottom: 22px;
+}
+
+.update-box p {
+    font-size: 16px;
+    color: navy;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.update-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.update-form input {
+    width: 520px;
+    height: 60px;
+    background-color: white;
+    border: none;
+    padding: 0 25px;
+    font-family: 'Mulish', sans-serif;
+    font-size: 16px;
+    color: navy;
+    outline: none;
+}
+
+.update-form input::placeholder {
+    color: gray;
+}
+
+.update-form button {
+    width: 260px;
+    height: 60px;
+    background-color: navy;
+    color: white;
+    border: none;
+    font-family: 'Mulish', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+.footer {
+    width: 100%;
+    background-color: navy;
+    color: white;
+    padding: 85px 0 30px 0;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 65px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-logo .logo {
+    margin-bottom: 25px;
+}
+
+.footer-social {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-social a {
+    width: 45px;
+    height: 45px;
+    border: 1px solid gold;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.footer-col h3,
+.footer-contact h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 22px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 14px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: lightblue;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-col ul li a span {
+    color: gold;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.footer-contact {
+    width: 330px;
+}
+
+.f-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 18px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.f-item b {
+    width: 85px;
+    flex-shrink: 0;
+    color: white;
+}
+
+.f-item p {
+    color: lightblue;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 25px;
+}
+
+.footer-bottom p {
+    font-size: 15px;
+    color: lightblue;
+}
+
+.footer-bottom p span {
+    color: white;
+}
+
