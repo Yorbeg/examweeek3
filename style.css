@@ -549,3 +549,90 @@ body {
     height: auto;
     display: block;
 }
+.chapters {
+    width: 100%;
+    background-color: whitesmoke;
+    padding: 100px 0;
+}
+
+.chapter-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.chapter-card {
+    width: 555px;
+    background-color: white;
+    padding: 40px;
+}
+
+.chapter-card h3 {
+    font-size: 22px;
+    font-weight: 800;
+    color: navy;
+    margin-bottom: 15px;
+}
+
+.chapter-card p {
+    font-size: 16px;
+    color: gray;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.chapter-info {
+    display: flex;
+    gap: 40px;
+}
+
+.c-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+}
+
+.c-dot {
+    width: 14px;
+    height: 14px;
+    background-color: gold;
+    border-radius: 50%;
+}
+
+.c-item b {
+    color: navy;
+}
+
+.c-item span {
+    color: gray;
+}
+
+.chapter-bottom {
+    text-align: center;
+}
+
+.btn-trail {
+    display: inline-block;
+    background-color: gold;
+    color: navy;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 20px 65px;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+.chapter-bottom p {
+    font-size: 15px;
+    color: gray;
+    line-height: 1.6;
+}
+
+.chapter-bottom p a {
+    color: navy;
+    font-weight: 700;
+    text-decoration: underline;
+}
