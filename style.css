@@ -391,3 +391,39 @@ body {
     color: lightblue;
     line-height: 1.6;
 }
+.trusted {
+    width: 100%;
+    background-color: white;
+    padding: 100px 0;
+}
+
+.brands {
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.brand {
+    width: 260px;
+    text-align: center;
+}
+
+.brand-img {
+    height: 95px;
+    width: auto;
+    margin: 0 auto 20px auto;
+    display: block;
+}
+
+.brand h3 {
+    font-size: 24px;
+    font-weight: 800;
+    color: navy;
+    margin-bottom: 12px;
+}
+
+.brand p {
+    font-size: 16px;
+    color: gray;
+    line-height: 1.6;
+}
